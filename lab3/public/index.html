@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab 3 File Storage</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <form id="request-form">
+          <label>
+            Method
+            <select id="method" name="method">
+              <option>GET</option>
+              <option>PUT</option>
+              <option>POST</option>
+              <option>DELETE</option>
+              <option>COPY</option>
+              <option>MOVE</option>
+            </select>
+          </label>
+
+          <label>
+            File path
+            <input id="path" name="path" value="/notes.txt" required />
+          </label>
+
+          <label id="destination-row" class="hidden">
+            Destination path
+            <input id="destination" name="destination" value="/notes-copy.txt" />
+          </label>
+
+          <label id="body-row" class="hidden">
+            Body
+            <textarea id="body" name="body" rows="7">Hello from Lab 3</textarea>
+          </label>
+
+          <button type="submit">Send request</button>
+        </form>
+      </section>
+
+      <section class="panel output-panel">
+        <div class="output-header">
+          <h2>Response</h2>
+          <span id="status">Idle</span>
+        </div>
+        <pre id="output">Choose a method and send a request.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

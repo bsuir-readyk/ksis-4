@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "jsx": "react-jsx",
+    "rootDir": "frontend",
+    "outDir": "public",
+    "skipLibCheck": true
+  },
+  "include": ["frontend/app.tsx"]
+}
