@@ -1,4 +1,6 @@
-Все методы работают с путем `/api/v1/files/<file>`.
+# Лабораторная работа 3: файловый HTTP API
+
+Все методы работают с путём `/api/v1/files/<file>`.
 
 ```sh
 pnpm client 127.0.0.1 8080 PUT    /file.txt local.txt
